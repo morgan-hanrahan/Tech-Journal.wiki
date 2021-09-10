@@ -1,6 +1,7 @@
 # Morgan's Tech Journal
 ## Course Journal 
-* [[NET150]]
+### First Year Classes
+####[[NET150]]
 * [[SYS255]]
 * [[CSI160]]
 * [[FOR240]]
