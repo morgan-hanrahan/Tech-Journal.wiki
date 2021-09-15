@@ -1,0 +1,1 @@
+In this lab we pulled up vShpere from a remote location to make sure we could connect to our work anywhere. 
