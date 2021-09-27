@@ -9,7 +9,8 @@ List ---> stores multiple values
 grades = [10,0,7,0,8,10]
 
 average = [8.5]       ---------> Can append a List using append() 
-        = [8.5,9.2]
+       
+ = [8.5,9.2]
 
 All items are assigned an index value starting at 0. 
 
