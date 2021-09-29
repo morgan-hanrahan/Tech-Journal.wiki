@@ -5,7 +5,7 @@
     - Adding a user to a group use: usermod -aG [groupname] [user]
 
 ### Editing the File Permissions
-**To impersonate another user: ** su - [user] 
+- To impersonate another user: su - [user] 
 - To change the group of a directory use: chgrp [groupname] [filename/directory]
 - File permissions are easy to read: 
    - The first '-' indicates the file type 
