@@ -22,4 +22,7 @@ del 'list name' will completely delete and wipe the list from memory
 
 remove() will remove an item from the list. If there's multiple of the same number it'll just delete the first one 
 
-pop() removes a value in a list based on it's index value
+pop() removes a value in a list based on its index value
+
+
+
