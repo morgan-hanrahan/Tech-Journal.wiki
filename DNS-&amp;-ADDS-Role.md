@@ -67,3 +67,20 @@ Create a new PTR record from the A record of fw01-morgan and ad01-morgan by unch
 The reverse DNS entry for fw01 and ad01 should be in the 5.0.10 reverse lookup zone. Refresh the view 
 
 ## Preparing wks01 to join your morgan.local
+Open the IPv4 Properties 
+
+Set wks01's preferred DNS server to 10.0.5.5 (ad01 address) 
+
+You can now ping by hostname
+
+## Joining WKS01 to your new domain 
+Go to Control Panel -> System & Security -> System 
+Under the System Properties click the change option to change the name. 
+
+The Computer and Name/Domain Changes tab should open. Change the Computer-name to: wks01-morgan with a domain of morgan 
+
+In the Windows Security Computer/Name/Domain Changes tab enter the name as: morgan.hanrahan-adm and enter a password 
+
+Restart wks01 
+
+
