@@ -1,4 +1,4 @@
-### Networking dhcp01 
+# Networking dhcp01 
 ## dhcp01 Network Settings
 IP address/Netmask: 10.0.5.3/24 
 
