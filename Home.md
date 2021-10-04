@@ -5,4 +5,3 @@
 ### Second Year Classes
 * [[SYS255]]
 * [[CSI160]]
-* [[FOR240]]
