@@ -37,6 +37,12 @@ Enable the Remove Recycle Bin icon from Desktop setting
 
 Click Apply. Ok, and close the Group Policy Editor 
 
+## Creating a Computer Policy 
+Computer policies are applied before login and affect the entire system and thus any logged in users 
 
+# Disble Last Login 
+Create and Link a new GPO within the SYS255\Computers OU called DisableLastLogin 
+
+The Security Filter on this policy should be applied to Domain Computers(not Authenticated Users). Edit the policy so that the "Do not display last user name" is enabled 
 
  
