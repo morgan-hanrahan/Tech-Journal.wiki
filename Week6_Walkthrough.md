@@ -13,22 +13,22 @@
 
 ## Creating the Certificate Authority
 - File System Prep 
-   -`cd /etc/pki/CA`
-   -`touch index.txt`- CA uses to keep track of certs 
-   -`echo 1000 > serial` - Every cert must have a different serial this is used to assign serial #'s to certs 
+   - `cd /etc/pki/CA`
+   - `touch index.txt`- CA uses to keep track of certs 
+   - `echo 1000 > serial` - Every cert must have a different serial this is used to assign serial #'s to certs 
 
 - Creating the CA's private key and certificate 
-   -`openssl genrsa -des3 -out private/cakey.pem 2048`
-   -`openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem`- Use Skiff101 for organization name, unti name, and common name 
+   - `openssl genrsa -des3 -out private/cakey.pem 2048`
+   - `openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem`- Use Skiff101 for organization name, unti name, and common name 
 
 - Creating the certificate request on the web server 
    - Generate private key for web server and certificate request. 
-         -`openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr`
+         - `openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr`
          - `scp websrv.csr _username_@_IPaddress_:/etc/pki/CA`
 
 - Signing the cert on the CA 
-`openssl ca -out websrv.crt -infiles websrv.csr`
-`scp websrv.crt _username_@_IPaddress_:/`
+   - `openssl ca -out websrv.crt -infiles websrv.csr`
+   - `scp websrv.crt _username_@_IPaddress_:/`
 - Verifying 
    - Make sure the following files have outputs using the cat command:  
       - cacert.pem
