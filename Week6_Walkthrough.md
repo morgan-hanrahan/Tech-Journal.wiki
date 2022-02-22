@@ -1,5 +1,3 @@
-# PCAP FILES
-
 # HTTPS 
 ## Creating a new CentOS server 
 - Select New Virtual Machine 
