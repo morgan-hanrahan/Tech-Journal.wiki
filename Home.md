@@ -5,3 +5,4 @@
 ### Second Year Classes
 * [[SYS255]]
 * [[CSI160]]
+* [[SEC260]]
