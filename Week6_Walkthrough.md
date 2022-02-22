@@ -23,8 +23,8 @@
 
 - Creating the certificate request on the web server 
    - Generate private key for web server and certificate request. 
-           - `openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr`
-           - `scp websrv.csr _username_@_IPaddress_:/etc/pki/CA`
+               - `openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr`
+               - `scp websrv.csr _username_@_IPaddress_:/etc/pki/CA`
 
 - Signing the cert on the CA 
    - `openssl ca -out websrv.crt -infiles websrv.csr`
