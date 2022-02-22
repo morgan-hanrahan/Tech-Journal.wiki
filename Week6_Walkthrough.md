@@ -2,14 +2,34 @@
 
 # HTTPS 
 ## Creating a new CentOS server 
+- Select New Virtual Machine 
+- Point to the downloaded ISO 
+- Name it whatever you wish 
+- Disk Size: 30 GB as a single file 
+- Uncheck "Automatically power on this VM after creation" 
 - Use Bridged networking 
-- Double-check you have an IP Address 
+- Follow installation prompts 
+- Don't forget to set ROOT password
 - Create a user account that you can use with SCP to copy files to the server 
    - `useradd _username_`
    - `passwd _username WantedPassword_ `
    - `usermod -aG wheel _username_` 
 - Make sure SSHD is running 
 - Update firewall to always all port 22 (SSH/SCP) 
+ 
+## Setting up Apache/HTTPD
+1) Run dhclient to request ip address 
+2) Double check you received an IP address
+3) Install Apache
+   - `yum install -y httpd`
+4) Firewall Commands 
+   - `firewall-cmd --permanent --add-port=80/tcp`
+   - `firewall-cmd --reload`
+   - `firewall-cmd --query-port=80/tcp`
+5) Start httpd service
+   - `systemctl start httpd`
+6) Check Apache Status 
+   - `systemctl status httpd`
 
 ## Creating the Certificate Authority
 - File System Prep 
