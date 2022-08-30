@@ -6,4 +6,7 @@
 * [[SYS255]]
 * [[CSI160]]
 * [[SEC260]]
+### Third Year Classes 
+* [[SEC335]]
+* [[SEC345]]
 
