@@ -1,4 +1,4 @@
-# Morgan's Tech Journal
+#Tech Journal
 ## Course Journal 
 ### First Year Classes
 * [[NET150]]
