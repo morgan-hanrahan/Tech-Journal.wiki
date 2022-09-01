@@ -1,4 +1,6 @@
 # Tech Journal
+## First Year Classes 
+* [[NET-150-01]]
 ## Second Year Classes
 * [[SYS-255-03]]
 * [[CSI-160-01]]
