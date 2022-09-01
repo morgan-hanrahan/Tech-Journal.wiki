@@ -1,12 +1,11 @@
 # Tech Journal
-## Course Journal 
-### First Year Classes
+## First Year Classes
 * [[NET150]]
-### Second Year Classes
+## Second Year Classes
 * [[SYS255]]
 * [[CSI160]]
 * [[SEC260]]
-### Third Year Classes 
+## Third Year Classes 
 * [[SEC335]]
 * [[SEC345]]
 
