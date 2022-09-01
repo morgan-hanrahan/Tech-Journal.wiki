@@ -24,10 +24,8 @@
 ## Rules of Engagement
 > “Agreement between tester(s) and those with permission to approve the test.” 
 
-1: Protections for Tester?
-
+1. Protections for Tester?
 2. Protections for Organization being tested?
- 
 3. Questions: Who, What, When, How, Where, Etc.
 
 ## Cyber-Attack Method
@@ -55,6 +53,84 @@ Targets are identified now try and find vulnerabilities to exploit:
 - Social Engineering 
 Look at vulnerability Scanner 
 - Nessus
+
+### Step 3: Exploit - _Take advantage of the vulnerability to successfully complete attack _
+Vulnerability fonud: 
+- Exploit the vulnerability for a successful attack 
+- Examples; 
+    - System compromise 
+        - Gain remote control of system 
+        - Trick someone into giving you creds 
+    - Denial-of-Service 
+        - Limited connection sockets 
+    - System Misuse
+        - Write access to web site: post scam pages 
+        - Write access to the file system: store copyrighted materials for illegal sharing 
+
+# Reconnaissance 
+## Goals: 
+- Network Info
+    - IP address, Ranges
+    - Domain Info
+    - Service provider 
+- Systems
+    - Service names/IPs
+- Applications 
+    - What's running 
+    - OS might not be vulnerable
+- Security Tools 
+    - Any filtering tools? 
+    - Firewalls 
+    - IPS
+    - Endpoint Protection 
+- People 
+    - Admins, Engineers 
+    - Developers 
+    - Others?
+    - “There is no patch for stupid” 
+- Partners
+    - Vendors
+    - Hosting Providers 
+
+## Active vs Passive Recon 
+### Active Recon 
+- Includes interacting directly with the target 
+- The target may not record our IP and log our activity
+- **Requires permission if going beyond public access**
+
+### Passive Recon 
+- Uses knowledge online 
+- Not interacting directly with the target 
+    - Target has no way of knowing, recording, or logging our activity 
+
+#### Domain Registrations 
+ICANN - Internet Coroportation for Assigned Names and Numbers 
+
+- Organizations must register domain names
+    - _Domain Whois_
+- Contact names, addresses, nameserver information
+
+#### IP Address Registration 
+IANA: Internet Assigned and Numbers Authority 
+    - Responsible for global coordination of IP addresses
+
+Divided into 5 regions: 
+- Each Region has a whois service
+    - AfriNIC
+    - APNIC
+    - ARIN
+    - LACNIC
+    - RIPE
+
+#### Google Hacking 
+- Using public search engines and directories can gain a lot of info 
+- “Google Hacking” - Using sites like Google to gather information anonymously 
+- What type of info? 
+    - Interesting people 
+    - Server info 
+    - Sensitive files 
+    - Vulnerabilities/Footholds 
+
 
 
 
