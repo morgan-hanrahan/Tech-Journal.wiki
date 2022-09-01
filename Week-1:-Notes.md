@@ -30,7 +30,7 @@
 
 ## Cyber-Attack Method
 > Cyber-attacks vary with motives and targets but generally follow the same pattern.  
-### Step 1. Reconnaissance - _Find the targets _
+### Step 1. Reconnaissance - *Find the targets*
 How do attackers identify targets? 
 - Automated network scans 
 - Scan for live hosts, server applications
@@ -40,7 +40,7 @@ How do attackers identify targets?
 - Acquire a list of targets from other attackers 
 - Social Engineering
 
-### Step 2. Probe - _Find the vulnerability _
+### Step 2. Probe - *Find the vulnerability*
 Targets are identified now try and find vulnerabilities to exploit: 
 - Improper security settings 
     - Admin forgot to enable controls 
@@ -54,7 +54,7 @@ Targets are identified now try and find vulnerabilities to exploit:
 Look at vulnerability Scanner 
 - Nessus
 
-### Step 3: Exploit - _Take advantage of the vulnerability to successfully complete attack _
+### Step 3: Exploit - *Take advantage of the vulnerability to successfully complete attack*
 Vulnerability fonud: 
 - Exploit the vulnerability for a successful attack 
 - Examples; 
