@@ -1,11 +1,11 @@
 # Tech Journal
-## First Year Classes 
+> Welcome to my tech journal! This journal contains my notes, labs, and other work related to my classes and projects. 
+
+## Classes
 * [[NET-150-01]]
-## Second Year Classes
 * [[SYS-255-03]]
 * [[CSI-160-01]]
 * [[SEC-260-01]]
-## Third Year Classes 
 * [[SEC-335-01]]
 * [[SEC-345-71]]
 
