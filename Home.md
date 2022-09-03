@@ -1,7 +1,7 @@
 # Tech Journal
 > Welcome to my tech journal! This journal contains my notes, labs, and other work related to my classes and projects. 
 
-## Classes: 
+## Class Journals: 
 * [[NET-150-01]]
 * [[SYS-255-03]]
 * [[CSI-160-01]]
