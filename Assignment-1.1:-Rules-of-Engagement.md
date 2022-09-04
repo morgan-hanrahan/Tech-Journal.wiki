@@ -1,8 +1,8 @@
-Accomplished: 
+## Accomplished: 
 > 
 
-Complications: 
+## Complications: 
 > 
 
-Helpful Tips for the Future: 
+## Helpful Tips for the Future: 
 > 
