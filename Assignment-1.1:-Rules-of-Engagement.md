@@ -1,8 +1,2 @@
-## Accomplished: 
-> 
-
-## Complications: 
-> 
-
-## Helpful Tips for the Future: 
-> 
+## Reflection
+> This lab focused on NASA and the rules they put into place for penetration testers. It followed all of the rules and why they are put in place, as well as, the list of steps the Pen Tester goes through. For the submission, we had to analyze the article and reflect on what we thought they were emphasizing and also compare it back to the class itself. 
