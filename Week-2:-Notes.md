@@ -17,4 +17,10 @@
     - Not intended to carry user data 
 * Ping is the most directly used ICMP 
 
-## 
+## NMAP Default Scan 
+* NMAP does discovery with 
+    - an ICMP echo request
+    - a TCP SYN packet to port 443 
+    - a TCP ACK packet to port 80 
+    - and an ICMP timestamp request 
+
