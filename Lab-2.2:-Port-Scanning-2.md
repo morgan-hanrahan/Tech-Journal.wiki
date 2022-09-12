@@ -1,0 +1,2 @@
+### Reflection 
+During this lab, we worked with windows ICMP, nmap RDP, remmina, and many different nmap flags. I found this lab pretty straightforward and didn't encounter any issues. In the future, I would probably work more with the man page of nmap in order to understand and figure out the function of all of the nmap flags. 
