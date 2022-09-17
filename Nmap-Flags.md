@@ -5,3 +5,4 @@ Link to all nmap flags: https://linux.die.net/man/1/nmap
 - ```-sV```: Examine open ports to determine service & version info
 - ```-A```: Enables OS detection, version detection, script scanning, and traceroute
 - ```--traceroute```: Trace hop path 
+- ```-sL```: lists targets to scan
