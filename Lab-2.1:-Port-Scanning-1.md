@@ -1,5 +1,2 @@
-## Accomplished 
-
-## Complications 
-
-## Helpful Tips for the Future 
+### Reflection 
+During this lab, we worked with bash echo, scripted bash echo, research /dev/tcp, and Nmap, examined the differences in Wireshark between using and not using sudo, and used different nmap flags. I originally struggled to write the main portscanner script for this lab, but I quickly resolved the issue after collaborating with others. 
