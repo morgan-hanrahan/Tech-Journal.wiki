@@ -18,20 +18,18 @@
 
 ### Step 4: Implement
 > 
-*[[Implementation Tasks]]
+* [[Implementation Tasks]]
+
 
 ### Step 5: Assess
-#### Assessment Tasks
-1. Assessor Selection 
-2. Assessment Plan 
-3. Control Assessments 
-4. Assessment Reports 
-5. Remediation Actions 
-6. Plan of Action and Milestones 
+> 
+* [[Assessment Tasks]]
+
 
 ### Step 6: Authorize 
 > 
-### Authorization Tasks 
+* [[Authorization Tasks]]
+
 1. Authorization Package 
 2. Risk Analysis and Determination 
 3. Risk Response 
