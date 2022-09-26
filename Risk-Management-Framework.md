@@ -11,14 +11,14 @@
 * [[Categorize Tasks]]
 
 
-### Step 3: Selection
-> 
+### Step 3: Select
+> The Select step's objective is to choose, customize, and record the controls required to safeguard the information system and organization in proportion to the risk to organizational operations and assets, people, other organizations, and the country. 
 * [[Selection Tasks]]
 
+
 ### Step 4: Implement
-#### Implementation Tasks 
-1. Control Implementation 
-2. Update Control Implementation Information 
+> 
+*[[Implementation Tasks]]
 
 ### Step 5: Assess
 #### Assessment Tasks
