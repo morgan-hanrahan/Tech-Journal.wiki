@@ -51,7 +51,7 @@ Unconscious bias that occurs when two things or people are judged in contrast to
 - Occurs when a judgment is made about someone based on their body language, appearance, or personal style.
 - Biases in Programming: 
     - ```IKEA Effect```: Overvaluing your solutions to a problem and undervaluing other solutions. 
-    - ```Hyperbolic Discounting ``: Going for an immediate payoff instead of waiting for a larger one. 
+    - ```Hyperbolic Discounting```: Going for an immediate payoff instead of waiting for a larger one. 
     - ```Premature Optimization```: Optimizing before you know you need to 
     - ```Recency Bias```: Placing a higher value on recent events rather than past ones 
     - ```Planning Fallacy```: Underestimating the time required to finish a task. 
