@@ -30,17 +30,7 @@
 > 
 * [[Authorization Tasks]]
 
-1. Authorization Package 
-2. Risk Analysis and Determination 
-3. Risk Response 
-4. Authorization Reporting 
 
 ### Step 7: Monitor
-#### Monitoring Tasks
-1. System and Environment Changes 
-2. Ongoing Assessments 
-3. Ongoing Risk Response 
-4. Authorization Package Updates 
-5. Security and Privacy Reporting 
-6. Ongoing Authorization 
-7. System Disposal 
+> 
+* [[Monitoring Tasks]] 
