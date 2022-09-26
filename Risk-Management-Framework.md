@@ -8,17 +8,8 @@
 
 ### Step 2: Categorize 
 > By identifying the negative effects on organizational operations and assets, people, other organizations, and the nation with regard to the loss of confidentiality, integrity, and availability of organizational systems and the information processed, stored, and transmitted by those systems, the Categorize step serves to inform organizational risk management processes and tasks. 
+* [[Categorize Tasks]]
 
-#### Categorization Tasks 
-1. **System Description** - The system's attributes are listed and recorded.
-
-2. **Security Categorization** - 
-    - The system has been classified in terms of security, and this includes the data that it processes, which is represented by the information categories that the organization has specified. 
-    - The security, privacy, and SCRM strategies include documentation of the security classification results.
-    - The enterprise architecture and the dedication to preserving corporate missions, business functions, and mission/business processes are compatible with the security categorization results.
-    - Results of security categorization show how the company manages risk.
-
-3. **Security Categorization Review and Approval** - Senior organizational executives assess the security classification results and approve the categorization decision.
 
 ### Step 3: Selection
 > 
