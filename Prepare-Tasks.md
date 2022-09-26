@@ -1,4 +1,4 @@
-### Prepare Tasks
+> Provides a summary of tasks and expected outcomes for the RMF Prepare step. 
 1. **Risk Management Roles** - Key roles for performing RMF are identified and allocated to specific people. 
 
 2. **Risk Management Strategy** - The organization establishes a risk management strategy that includes determining and expressing its level of risk tolerance. 
