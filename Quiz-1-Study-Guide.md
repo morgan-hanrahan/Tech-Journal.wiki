@@ -1,4 +1,4 @@
-## Definition of a penetration test 
+## Definition of a Penetration Test 
 ## Pros/Cons - White Box/Black Box 
 ## Vulnerability Assessment vs. Pen Test
 ## Differences between Pen Testing and Attacks 
