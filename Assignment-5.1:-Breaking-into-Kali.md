@@ -1,4 +1,4 @@
-## Single User Mode Hack for Debian Guide
+## Single User Mode Hack for Debian
 1. Restart your Kali box 
 2. As it's restarting hit the space bar to get into boot mode
 3. Now you are presented with two options: Kali GNU/Linux & Advanced Options for Kali GNU/Linux 
