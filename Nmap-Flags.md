@@ -6,3 +6,6 @@ Link to all nmap flags: https://linux.die.net/man/1/nmap
 - ```-A```: Enables OS detection, version detection, script scanning, and traceroute
 - ```--traceroute```: Trace hop path 
 - ```-sL```: lists targets to scan
+- ```--open```: Only shows hosts with open ports
+- ```-oG```: Allows you to write a greppable output into a file 
+- ```-v```: verbose
