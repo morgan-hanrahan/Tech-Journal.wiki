@@ -95,7 +95,7 @@ Vulnerability fonud:
 ## Active vs Passive Recon 
 ### Active Recon 
 - Includes interacting directly with the target 
-- The target may not record our IP and log our activity
+- The target may record our IP and log our activity
 - **Requires permission if going beyond public access**
 
 ### Passive Recon 
