@@ -24,4 +24,23 @@
 ``` Risk Severity = Likelihood * Impact ```
 
 ### Risk Analysis 
-- 
+- Inherent risk 
+    - Original level of risk that exists before implementing any controls 
+- Residual risk 
+    - Remains after an organization implements controls designed to mitigate, avoid, and/or transfer the inherent risk 
+- Risk appetite 
+    - Level of risk that is willing to accept as a cost of doing business 
+
+Organizations can implement these concepts only if they have a high degree of risk awareness. 
+
+### Disaster Recovery Planning 
+> Discipline in developing preparations to resume activities as soon as possible after a catastrophe. 
+- Creates a formal, broad disaster recovery plan for the organization, as well as specialized functional recovery plans for important business processes as needed. 
+
+### Business Impact Analysis 
+> Formal procedure for identifying mission-critical functions inside an organization and facilitating the identification of vital systems that support those functions.
+- There are four key metrics used in the BIA process 
+    - ```The Mean Time Between Failures (MTBF)```: measure of reliability of a system. 
+    - ```The Mean Time to Repair (MTTR)```: average amount of time to restore a system to its normal operating state after a failure 
+    - ```The Recovery Time Objective (RTO)```: amount of time that the organization can tolerate a system being down before it is repaired. 
+    - ```The Recovery Point Objective (RPO)```: amount of data that the organization can tolerate losing during an outage. 
