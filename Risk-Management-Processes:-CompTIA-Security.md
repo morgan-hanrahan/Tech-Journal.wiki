@@ -24,8 +24,8 @@ Risk Assessments involve four main phases:
 7. After-action reporting 
 
 ### Documentation 
-> Each phase of your organization's recovery plans should be carefully documented and stored safely in both hard and software copy. 
-- The disaster recovery plan must be precise and detailed so that anyone can follow the instructions without requiring further clarification. 
+> Each phase of your organization's disaster recovery plans should be meticulously recorded and securely stored in both hard and software copies.
+- The disaster recovery plan should be accurate and detailed enough that anyone can follow the instructions without further explanation.
 - The DRP documentation should include: 
     - ```Notifications lists```: A list of people and businesses to notify in case of a disaster 
     - ```Contact information```: Phone numbers and contact information for employees, vendors, data recovery agencies, and offsite facilities. 
