@@ -1,0 +1,2 @@
+### Reflection
+In this lab, we investigated the tcp streams for a normal webshell, worked with Weeveley to construct a php agent and run a session, and evaluated the Weevely tcp stream in wireshark. This lab was quite simple for me, and I had no problems. I had previously worked extensively with Wireshark, so I was able to traverse it very well. I like working with Weevely and would like to see what else the tool may be used for. 
