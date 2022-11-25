@@ -1,5 +1,5 @@
-## Exploiting Cupcake 
+## Important Metasploit Commands 
 
-## Exploiting Nancurunir 
+## Exploiting Nancurunir via Metasploit 
 
 ## Reflection
