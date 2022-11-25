@@ -68,29 +68,29 @@ employee training to avoid these instances.
 #### SOX 
 The most critical SOX compliance criteria are 302, 404, 409, 802, and 906. These are especially crucial for firms involved in data protection.
 
-Section 302: Corporate Responsibility for Financial Reports 
+```Section 302```: Corporate Responsibility for Financial Reports 
 - Every public company must file periodic financial 
 statements and the internal control structure with the SEC. 
 
-Section 404: Management Assessment of Internal Controls 
+```Section 404```: Management Assessment of Internal Controls 
 - All annual financial reports must include an Internal Control 
 Report declaring that management is responsible for an 
 acceptable internal control structure, as well as an 
 evaluation of the control structures effectiveness by 
 management.
 
-Section 409: Real-Time Issuer Disclosures 
+```Section 409```: Real-Time Issuer Disclosures 
 - Companies are required to disclose, on a real-time basis, 
 any material changes in the financial condition or 
 operations. 
 
-Section 802: Criminal Penalties for Altering Documents 
+```Section 802```: Criminal Penalties for Altering Documents 
 - Altering, destroying, mutilating, concealing, or falsifying 
 financial records, documents, or tangible objects with the 
 aim to hinder, impede, or influence legal investigations is 
 punishable by up to 20 years in jail.
 
-Section 906: Corporate Responsibility for Financial Reports
+```Section 906```: Corporate Responsibility for Financial Reports
 - Criminal penalty for certifying a misleading or fraudulent 
 financial report can be $5 million or more in fines and 20 
 years in prison. 
