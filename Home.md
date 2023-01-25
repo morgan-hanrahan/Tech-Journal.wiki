@@ -2,7 +2,7 @@
 > Welcome to my tech journal! This journal contains my notes, labs, and other work related to my classes and projects. 
 
 ## Class Journals: 
-* [[NET-150-01]]
+* [[Network Fundamentals]]
 * [[SYS-255-03]]
 * [[CSI-160-01]]
 * [[SEC-260-01]]
