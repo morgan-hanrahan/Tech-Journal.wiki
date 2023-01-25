@@ -4,7 +4,7 @@
 ## Class Journals: 
 * [[Network Fundamentals]]
 * [[Systems Admin and Network Services I]]
-* [[CSI-160-01]]
+* [[Python Programming]]
 * [[SEC-260-01]]
 * [[SEC-335-01]]
 * [[SEC-345-71]]
