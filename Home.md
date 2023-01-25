@@ -3,7 +3,7 @@
 
 ## Class Journals: 
 * [[Network Fundamentals]]
-* [[SYS-255-03]]
+* [[Systems Admin and Network Services I]]
 * [[CSI-160-01]]
 * [[SEC-260-01]]
 * [[SEC-335-01]]
