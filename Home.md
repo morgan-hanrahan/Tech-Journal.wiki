@@ -7,5 +7,5 @@
 * [[Python Programming]]
 * [[Web and Applications Security]]
 * [[Ethical Hacking and Penetration Testing]]
-* [[SEC-345-71]]
+* [[Information Assurance]]
 
