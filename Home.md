@@ -6,6 +6,6 @@
 * [[Systems Admin and Network Services I]]
 * [[Python Programming]]
 * [[Web and Applications Security]]
-* [[SEC-335-01]]
+* [[Ethical Hacking and Penetration Testing]]
 * [[SEC-345-71]]
 
