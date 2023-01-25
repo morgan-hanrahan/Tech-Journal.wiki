@@ -5,7 +5,7 @@
 * [[Network Fundamentals]]
 * [[Systems Admin and Network Services I]]
 * [[Python Programming]]
-* [[SEC-260-01]]
+* [[Web and Applications Security]]
 * [[SEC-335-01]]
 * [[SEC-345-71]]
 
