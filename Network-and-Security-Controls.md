@@ -1,2 +1,3 @@
 [[Vyos Documentation]]
+
 [[Syslog Documentation]]
